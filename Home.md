@@ -2,7 +2,7 @@
 - Compléter une mission en collectant des plantes
 - zone de collecte de plantes
 - remplissage aléatoire de plantes inutiles et de plantes à collecter
-- Déplacements souris + clavier
+- Déplacements manette + clavier
 - Collecte de plante dans l'inventaire
 - Plusieurs niveaux de complexité croissante
 - Croissance des plantes, les plantes à collecter ? les autres
